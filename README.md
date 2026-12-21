@@ -3,10 +3,9 @@
 A small, offline-first farm record and decision-support app for the six-bed statice farm.
 
 ## Start using it
-1. Download and unzip the package.
-2. Open `index.html` in Chrome, Edge or Firefox.
-3. No installation, account, server or internet connection is required.
-4. Use the tabs to record watering, plant health, harvests, sales, farm tasks and costs.
+Open `index.html` in Chrome, Edge or Firefox.
+No installation, account, server or internet connection is required.
+Use the tabs to record watering, plant health, harvests, sales, farm tasks and costs.
 
 ## Preloaded farm information
 The app starts with the plant counts supplied on 21 December 2026:
